@@ -1,0 +1,29 @@
+# Frontend
+streamlit
+requests
+
+# Backend
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+pymongo
+
+# AWS
+boto3
+awswrangler
+
+# LangChain and RAG
+langchain
+langchain-classic
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# Vector Store
+faiss-cpu
+
+# Document Processing
+pypdf
+docx2txt
